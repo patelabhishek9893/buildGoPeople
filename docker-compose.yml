@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  clang:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: go-people-dev
+    network_mode: host
+    stdin_open: true
+    tty: true
